@@ -67,10 +67,10 @@ else:
 
         total_value += stock_value
 
-        print(f"{stock:<10} {quantity:<11} ${price:<10} ${stock_value}")
+        print(f"{stock:<10} {quantity:<11} ${price:<10.2f} ${stock_value:<10.2f}")
 
     print("--------------------------------")
-    print(f"Total Investment Value: ${total_value}")
+    print(f"Total Investment Value: ${total_value:.2f}")
 
 # Save portfolio to CSV
 if portfolio:
@@ -89,3 +89,5 @@ if portfolio:
         writer.writerow(["Total Investment", "", "", total_value])
 
     print("\nPortfolio successfully saved to portfolio.csv!")
+else:
+    print("\nNo stocks to save. Your portfolio is empty.")
